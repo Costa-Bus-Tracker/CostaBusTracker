@@ -1,0 +1,25 @@
+================================================================================
+REGISTRO DE CAMBIOS Y AUDITORIA DOCUMENTAL - COSTA BUS TRACKER (VERSION 4.0)
+================================================================================
+Proyecto: Plataforma Web Progresiva (PWA) y Telemetria IoT en Tiempo Real
+Corredor: Autlan de Navarro - Casimiro Castillo - La Huerta - Melaque - Barra de Navidad
+Flota Modelada: 17 autobuses regulares (Autocamiones del Pacifico: 11, Primera Plus: 4, ETN: 2)
+Fecha de Actualizacion: 1 de diciembre de 2026
+Base de Partida: Version 3.0 (Secciones 1 a 12 y Anexos A a G)
+
+1. INCORPORACION DE LA SECCION 13: EJECUCION EN TIEMPO REAL, MONITOREO DE AVANCE Y CONTROL DE CAMBIOS
+- Subseccion 13.1 (Alimentacion y Operacion del Tablero Vivo):
+  * Carga de los 40 paquetes de trabajo de la EDT en GitHub Projects con asignacion de responsables, horas-hombre, fechas y enlaces directos a ramas y Pull Requests del monorepo (Tabla 46).
+- Subseccion 13.2 (Monitoreo Comparativo Real vs. Linea Base):
+  * Corte semanal al inicio de diciembre de 2026 (Semana 12): 29 de 40 paquetes completados (72.7% de avance real acumulado frente al 72.1% planeado), confirmando el cumplimiento del MVP (Hito H7) y documentando impedimentos resueltos en CI y arranque GPS (Tabla 47).
+- Subseccion 13.3 (Bitacora Oficial de Control de Cambios - Change Requests):
+  * Documentacion formal de 4 solicitudes de cambio (CR-01 a CR-04) evaluadas bajo el triangulo de restricciones (alcance, tiempo y costo) y firmadas por la Direccion del Proyecto (Tabla 48).
+
+2. INCORPORACION DEL ANEXO H: DIAGNOSTICO ASISTIDO POR IA SOBRE CUELLOS DE BOTELLA E IMPACTO TECNICO DE CAMBIOS
+- Evaluacion preventiva de impacto arquitectonico sobre la solicitud CR-02 (conmutacion energetica sin microcortes en cabina, suavizado de interpolacion Leaflet a 60 s y balanceo de pruebas en Sprints 4 y 5) (Tabla 49).
+- Registro de enlaces publicos oficiales al repositorio de GitHub y al tablero activo en GitHub Projects para auditoria docente.
+
+3. ESTADO CONSOLIDADO DEL EXPEDIENTE EN VERSION 4.0
+- Estructura total: 13 secciones principales + 8 anexos tecnicos, legales y operativos (Anexos A a H).
+- Total de tablas auditadas y numeradas consecutivamente: 49 tablas.
+================================================================================
